@@ -1,0 +1,41 @@
+{
+  "name": "cipherforge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CipherForge — a fast, private, client-side C++ obfuscator and minifier for competitive programming.",
+  "keywords": [
+    "cpp",
+    "obfuscator",
+    "minifier",
+    "competitive-programming",
+    "codeforces",
+    "developer-tools",
+    "react",
+    "typescript"
+  ],
+  "author": "shahriar-ahmed-seam",
+  "license": "MIT",
+  "homepage": "https://github.com/shahriar-ahmed-seam/cipherforge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shahriar-ahmed-seam/cipherforge.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.0"
+  }
+}
